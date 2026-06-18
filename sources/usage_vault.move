@@ -51,7 +51,7 @@ module langclaw_memory::usage_vault {
 
     /// Deposit native SUI into the shared vault. The Sui replacement for the EVM
     /// `deposit()` payable. Argument order (vault object first, then pure args)
-    /// matches `buildMoveArguments` in `backend/src/lib/sui-onchain.ts`.
+    /// matches `buildMoveArguments` in the backend repo `src/lib/sui-onchain.ts`.
     public fun deposit(
         vault: &mut Vault,
         payment: Coin<SUI>,

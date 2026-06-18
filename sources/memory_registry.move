@@ -19,7 +19,7 @@ module langclaw_memory::memory_registry {
     }
 
     /// Record metadata-only proof of an encrypted Walrus memory.
-    /// Argument order matches `buildMoveArguments` in `backend/src/lib/sui-registry.ts`.
+    /// Argument order matches `buildMoveArguments` in the backend repo `src/lib/sui-registry.ts`.
     public fun record_memory(
         run_id: String,
         content_hash: String,

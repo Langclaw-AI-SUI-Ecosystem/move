@@ -2,6 +2,12 @@
 
 On-chain layer for Langclaw's private memory agent. Two responsibilities:
 
+Related repositories:
+
+- Backend: https://github.com/Langclaw-AI-SUI-Ecosystem/backend
+- Frontend: https://github.com/Langclaw-AI-SUI-Ecosystem/frontend
+- Index repository: https://github.com/Langclaw-AI-SUI-Ecosystem/langclaw-sui-walrus
+
 | Module | Function | Purpose |
 | --- | --- | --- |
 | `memory_registry` | `record_memory(run_id, content_hash, walrus_blob_id, walrus_object_id, seal_policy_id, owner)` | Emits a `MemoryRecorded` event — **metadata-only**, publicly auditable proof that an encrypted Walrus memory exists. Never receives private content. |
@@ -27,7 +33,7 @@ sui client publish --gas-budget 200000000
 sui client call --package <packageId> --module usage_vault --function create_vault --gas-budget 100000000
 ```
 
-After publishing, set in `backend/.env`:
+After publishing, set these values in the backend repo `.env`:
 
 ```bash
 SUI_REGISTRY_ENABLED=true

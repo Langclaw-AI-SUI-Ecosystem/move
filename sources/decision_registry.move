@@ -11,7 +11,7 @@ module langclaw_memory::decision_registry {
 
     /// Emitted for every anchored agent decision. `decision_hash` is the hex
     /// string of the canonical evidence-bundle hash computed off-chain by the
-    /// backend (see `backend/src/lib/langclaw/proof.ts`).
+    /// backend (see the backend repo `src/lib/langclaw/proof.ts`).
     public struct DecisionRecorded has copy, drop {
         agent_id: u64,
         run_id: String,
